@@ -1,0 +1,18 @@
+# Penalty Shootout Arena
+
+> A free, physics-driven 3D penalty shootout game that runs entirely in the
+> web browser — no download, no sign-up. Pick a legendary striker and keeper,
+> drag to bend shots past world-class goalkeepers, dive to make saves, and
+> play friends in live online 1v1 or pass-and-play duels.
+
+## Key facts
+
+- Free to play, browser-based (desktop and mobile), no installation
+- Modes: Vs AI (3 difficulties), Online 1v1 (quick match or private room
+  codes), Local Duel (pass-and-play), Custom Match (own rules, shooting and
+  goalkeeping drills)
+- Realistic ball physics with curve and drag, slow-motion replays,
+  goal-line-technology decisions, procedural stadiums, crowd, and audio
+- Shooting: drag to aim — direction sets placement, distance sets power
+- Goalkeeping: point to aim the dive, tap or click to commit
+- Career stats (wins, goals, saves) persist between visits
